@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06 04:06:52",
+ "updated_at": "2026-12-06 14:31:22",
  "totals": {
   "sources": 5,
   "alive_sources": 5,
@@ -10,8 +10,8 @@
   "影视仓·单仓聚合(167站)",
   "高天流云(33站)",
   "影视仓·欧歌线路",
-  "影视仓·4K专线(53站)",
-  "饭太硬备用(spider)"
+  "饭太硬备用(spider)",
+  "影视仓·4K专线(53站)"
  ],
  "sources": [
   {
@@ -23,16 +23,16 @@
     "https://gh-proxy.net/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json"
    ],
    "ok": true,
-   "ms": 204,
+   "ms": 238,
    "sites": 552,
    "lives": 21,
    "parses": 85,
    "alive": 3,
    "probed": 3,
-   "score": 98.64,
+   "score": 98.41,
    "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
    "err": "",
-   "ts": 1796529928
+   "ts": 1796567357
   },
   {
    "id": "gaotian",
@@ -42,16 +42,16 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
    ],
    "ok": true,
-   "ms": 223,
+   "ms": 257,
    "sites": 33,
    "lives": 0,
    "parses": 0,
    "alive": 3,
    "probed": 3,
-   "score": 89.51,
+   "score": 89.29,
    "used_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
    "err": "",
-   "ts": 1796529928
+   "ts": 1796567357
   },
   {
    "id": "ysc_ouge",
@@ -61,35 +61,16 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json"
    ],
    "ok": true,
-   "ms": 472,
+   "ms": 43,
    "sites": 12,
    "lives": 2,
    "parses": 11,
    "alive": 3,
    "probed": 3,
-   "score": 80.85,
+   "score": 83.71,
    "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/ouge.json",
    "err": "",
-   "ts": 1796529928
-  },
-  {
-   "id": "ysc_4k",
-   "name": "影视仓·4K专线(53站)",
-   "urls": [
-    "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/4k.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json"
-   ],
-   "ok": true,
-   "ms": 193,
-   "sites": 53,
-   "lives": 2,
-   "parses": 17,
-   "alive": 2,
-   "probed": 3,
-   "score": 76.38,
-   "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/4k.json",
-   "err": "",
-   "ts": 1796529928
+   "ts": 1796567357
   },
   {
    "id": "fty_backup",
@@ -99,17 +80,36 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json"
    ],
    "ok": true,
-   "ms": 2191,
+   "ms": 250,
    "sites": 3,
    "lives": 1,
    "parses": 0,
    "alive": 3,
    "probed": 3,
-   "score": 66.39,
+   "score": 79.33,
    "used_url": "https://cdn.jsdelivr.net/gh/FongMi/CatVodSpider@main/json/config.json",
    "err": "",
-   "ts": 1796529928
+   "ts": 1796567357
+  },
+  {
+   "id": "ysc_4k",
+   "name": "影视仓·4K专线(53站)",
+   "urls": [
+    "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/4k.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json"
+   ],
+   "ok": true,
+   "ms": 40,
+   "sites": 53,
+   "lives": 2,
+   "parses": 17,
+   "alive": 2,
+   "probed": 3,
+   "score": 77.4,
+   "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/4k.json",
+   "err": "",
+   "ts": 1796567357
   }
  ],
- "local_url": "http://10.0.130.98:8848/tvbox.json"
+ "local_url": "http://10.1.0.141:8848/tvbox.json"
 }
