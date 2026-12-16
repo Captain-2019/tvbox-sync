@@ -27,6 +27,7 @@
    "key": "PanMarket",
    "name": "🐼┃网盘┃应用",
    "type": 3,
+   "timeout": 30,
    "api": "csp_PanMarket",
    "searchable": 0,
    "style": {
@@ -34,6 +35,10 @@
    },
    "ext": {
     "categories": [
+     {
+      "name": "肥猫本地包",
+      "url": "https://pan.quark.cn/s/3b4132a01b9e"
+     },
      {
       "name": "Fongmi影视",
       "url": "https://pan.quark.cn/s/7129866d8655"
@@ -78,7 +83,8 @@
    "timeout": 30,
    "ext": {
     "site_urls": [
-     "http://oo.sduc.site/"
+     "http://sd.sduc.live/",
+     "http://go.sduc.store/"
     ],
     "threadinfo": {
      "chunksize": 512,
@@ -224,18 +230,23 @@
    "filterable": 1
   },
   {
-   "key": "蔬菜",
-   "name": "🫛┃蔬菜┃APP",
-   "type": 3,
-   "api": "csp_AppGet",
-   "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725"
-  },
-  {
    "key": "csp_Jpys",
    "name": "🥇️┃金牌┃影视",
    "type": 3,
    "api": "csp_Jpys",
-   "ext": "https://y2s52n7.com"
+   "ext": "https://m.vv3nwjk.com"
+  },
+  {
+   "key": "白天鹅",
+   "name": "🦆┃天鹅┃APP",
+   "type": 3,
+   "api": "csp_AppTe"
+  },
+  {
+   "key": "csp_Tvyb",
+   "name": "🌤︎️┃云播┃影视",
+   "type": 3,
+   "api": "csp_Tvyb"
   },
   {
    "key": "荐片",
@@ -259,6 +270,17 @@
    "type": 3,
    "api": "csp_Gz360",
    "playerType": 2
+  },
+  {
+   "key": "厂长",
+   "name": "🏭┃厂长┃影视",
+   "type": 3,
+   "playerType": "2",
+   "api": "csp_Czsapp",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": "https://www.4kcz.com"
   },
   {
    "key": "csp_SP360",
@@ -315,6 +337,15 @@
     "ratio": 3.8
    },
    "gridview": "0-0-4.1"
+  },
+  {
+   "key": "csp_Music",
+   "name": "🎤世纪┃音乐",
+   "type": 3,
+   "api": "csp_Music",
+   "quickSearch": 0,
+   "changeable": 0,
+   "ext": " http://www.yyugg.com|play "
   },
   {
    "key": "酷狗",
@@ -1698,7 +1729,7 @@
    "ext": "./lib/jp.js"
   },
   {
-   "key": "厂长",
+   "key": "laoliubei_厂长",
    "name": "📔┃厂长┃不卡",
    "type": 3,
    "api": "csp_NewCz",
