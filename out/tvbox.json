@@ -516,7 +516,7 @@
   },
   {
    "key": "Doubanaaaa",
-   "name": "🐮【更新日期:20261219】🐮",
+   "name": "🐮【更新日期:20261221】🐮",
    "type": 3,
    "api": "csp_NewDouBanGuard",
    "indexs": 1,
@@ -1032,6 +1032,14 @@
    "name": "🤡魔都┃动漫🤡",
    "type": 3,
    "api": "csp_AnimeAiMoDuGuard",
+   "searchable": 1,
+   "changeable": 0
+  },
+  {
+   "key": "BookYunTing",
+   "name": "🎃‍小云┃听书🎃",
+   "type": 3,
+   "api": "csp_BookYunTingGuard",
    "searchable": 1,
    "changeable": 0
   },
@@ -6910,32 +6918,6 @@
    "searchable": 0
   },
   {
-   "key": "local",
-   "name": "Local",
-   "type": 3,
-   "api": "csp_Local",
-   "searchable": 0,
-   "changeable": 0
-  },
-  {
-   "key": "market",
-   "name": "Market",
-   "type": 3,
-   "api": "csp_Market",
-   "searchable": 0,
-   "changeable": 0,
-   "ext": "./market.json"
-  },
-  {
-   "key": "push_agent@fty_backup",
-   "name": "Push",
-   "type": 3,
-   "api": "csp_Push",
-   "searchable": 0,
-   "changeable": 0,
-   "timeout": 60
-  },
-  {
    "key": "drpy_js_豆瓣@ysc_4k",
    "name": "🔥聚玩盒子4K",
    "type": 3,
@@ -7554,20 +7536,6 @@
    "timeout": 10
   },
   {
-   "name": "MQiTV",
-   "api": "csp_MQiTV",
-   "ext": [
-    {
-     "name": "Hotel A",
-     "url": "https://127.0.0.1:4433"
-    },
-    {
-     "name": "Hotel B",
-     "url": "http://127.0.0.1"
-    }
-   ]
-  },
-  {
    "name": "咪咕",
    "type": 0,
    "url": "https://develop202.github.io/migu_video/interface.txt",
@@ -7626,20 +7594,6 @@
    "ua": "okhttp/3.15",
    "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
    "logo": "https://epg.112114.xyz/logo/{name}.png"
-  },
-  {
-   "name": "MQiTV",
-   "api": "csp_MQiTV",
-   "ext": [
-    {
-     "name": "Hotel A",
-     "url": "https://127.0.0.1:4433"
-    },
-    {
-     "name": "Hotel B",
-     "url": "http://127.0.0.1"
-    }
-   ]
   }
  ],
  "parses": [

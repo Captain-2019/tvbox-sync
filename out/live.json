@@ -11,20 +11,6 @@
   "timeout": 10
  },
  {
-  "name": "MQiTV",
-  "api": "csp_MQiTV",
-  "ext": [
-   {
-    "name": "Hotel A",
-    "url": "https://127.0.0.1:4433"
-   },
-   {
-    "name": "Hotel B",
-    "url": "http://127.0.0.1"
-   }
-  ]
- },
- {
   "name": "咪咕",
   "type": 0,
   "url": "https://develop202.github.io/migu_video/interface.txt",
@@ -83,19 +69,5 @@
   "ua": "okhttp/3.15",
   "epg": "http://diyp.112114.xyz/?ch={name}&date={date}",
   "logo": "https://epg.112114.xyz/logo/{name}.png"
- },
- {
-  "name": "MQiTV",
-  "api": "csp_MQiTV",
-  "ext": [
-   {
-    "name": "Hotel A",
-    "url": "https://127.0.0.1:4433"
-   },
-   {
-    "name": "Hotel B",
-    "url": "http://127.0.0.1"
-   }
-  ]
  }
 ]
