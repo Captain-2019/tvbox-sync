@@ -18,20 +18,6 @@
   "timeout": 10
  },
  {
-  "name": "手动不知何时更新",
-  "type": 0,
-  "url": "https://szyyds.cn/tv/live/x.txt",
-  "playerType": 2,
-  "timeout": 10
- },
- {
-  "name": "有效期27年7月",
-  "type": 0,
-  "url": "http://m.szyyds.cn/api.php?token=8664f352657e8b13585bcf0f84fc3512",
-  "playerType": 2,
-  "timeout": 10
- },
- {
   "name": "音乐所",
   "type": 0,
   "url": "https://szyyds.cn/tv/live/yy.txt",
