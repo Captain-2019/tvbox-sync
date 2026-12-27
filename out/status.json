@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27 11:56:12",
+ "updated_at": "2026-12-27 21:29:50",
  "totals": {
   "sources": 5,
   "alive_sources": 4,
@@ -22,16 +22,16 @@
     "https://gh-proxy.net/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json"
    ],
    "ok": true,
-   "ms": 54,
+   "ms": 267,
    "sites": 556,
    "lives": 21,
    "parses": 85,
    "alive": 3,
    "probed": 3,
-   "score": 99.64,
+   "score": 98.22,
    "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/%E5%8D%95%E4%BB%93%E8%81%9A%E5%90%88.json",
    "err": "",
-   "ts": 1798372353
+   "ts": 1798406923
   },
   {
    "id": "gaotian",
@@ -41,16 +41,16 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/gaotianliuyun/gao/master/0827.json"
    ],
    "ok": true,
-   "ms": 86,
+   "ms": 103,
    "sites": 33,
    "lives": 0,
    "parses": 0,
    "alive": 3,
    "probed": 3,
-   "score": 90.43,
+   "score": 90.31,
    "used_url": "https://cdn.jsdelivr.net/gh/gaotianliuyun/gao@master/0827.json",
    "err": "",
-   "ts": 1798372353
+   "ts": 1798406923
   },
   {
    "id": "ysc_ouge",
@@ -60,16 +60,16 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/ouge.json"
    ],
    "ok": true,
-   "ms": 39,
+   "ms": 256,
    "sites": 12,
    "lives": 2,
    "parses": 11,
    "alive": 3,
    "probed": 3,
-   "score": 83.74,
+   "score": 82.29,
    "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/ouge.json",
    "err": "",
-   "ts": 1798372353
+   "ts": 1798406923
   },
   {
    "id": "ysc_4k",
@@ -79,16 +79,16 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/Lightconer/tvbox-ysc-config/main/output/4k.json"
    ],
    "ok": true,
-   "ms": 43,
+   "ms": 258,
    "sites": 53,
    "lives": 2,
    "parses": 17,
    "alive": 2,
    "probed": 3,
-   "score": 77.38,
+   "score": 75.95,
    "used_url": "https://cdn.jsdelivr.net/gh/Lightconer/tvbox-ysc-config@main/output/4k.json",
    "err": "",
-   "ts": 1798372353
+   "ts": 1798406923
   },
   {
    "id": "fty_backup",
@@ -107,8 +107,8 @@
    "score": -1,
    "used_url": "",
    "err": "HTTP 404",
-   "ts": 1798372353
+   "ts": 1798406923
   }
  ],
- "local_url": "http://10.1.0.180:8848/tvbox.json"
+ "local_url": "http://10.0.138.0:8848/tvbox.json"
 }
